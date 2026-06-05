@@ -1,0 +1,8 @@
+{
+  "name": "样品管理系统",
+  "description": "A high-precision industrial lab and production sample lifecycle management platform for factory quality control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
